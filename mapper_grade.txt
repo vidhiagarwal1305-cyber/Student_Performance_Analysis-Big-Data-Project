@@ -14,5 +14,6 @@ with open("student_performance.csv", "r") as f:
             else:
                 category = "D_Grade"
             print(category + "\t" + "1")
-        except:
-            pass
+        except:(ValueError, KeyError, TypeError):
+            print("Invalid grade data", file=__import__("sys").stderr)
+            
